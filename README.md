@@ -29,10 +29,12 @@ After importing `Catppuccin Latte` and `Catppuccin Mocha`, configure `~/.gemini/
 
 > **Tip**: `"paintScreen"` defaults to `false` so your terminal emulator's native background/opacity (e.g. Ghostty) is preserved. Set `"paintScreen": true` in `~/.gemini/antigravity-cli/themes/catppuccin-*.json` if your terminal uses a different theme and you want `agy` to paint the screen background via OSC 10/11/12.
 
-## Regenerate
+## Development
 
 ```bash
 python3 scripts/generate.py
+python3 scripts/check.py
+git config --local core.hooksPath .githooks
 ```
 
 ## License
